@@ -1,0 +1,17 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "doc-runbook"
+version = "0.1.0"
+description = "Find copy-and-paste errors in Bash and PowerShell examples in Markdown."
+readme = "README.md"
+requires-python = ">=3.10"
+license = "MIT"
+
+[project.scripts]
+doc-runbook = "doc_runbook:main"
+
+[tool.setuptools]
+py-modules = ["doc_runbook"]
